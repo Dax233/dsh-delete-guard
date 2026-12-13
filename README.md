@@ -146,3 +146,9 @@ npm test
 ## License
 
 MIT
+
+## 兼容性
+
+- DSH `0.2.2-rc.1` 及之后（`engines.dsh: >=0.2.2-rc.1`，只设下限），**已在 0.3.0-rc.1 实测**：
+  `tools/pre-execute` 的 `(exec, next)` 契约与 `exec.name`/`exec.arguments` 在 0.3.0 未变，
+  复合/嵌套删除仍被拒绝，判定与 0.2.x 一致。
