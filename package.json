@@ -1,13 +1,13 @@
 {
   "name": "@local/dsh-delete-guard",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "private": true,
   "description": "Reject shell commands where a destructive delete is sequenced, piped, nested or wrapped, and reject filesystem deletes hidden in run_code or interpreter-evaluated literals.",
   "license": "MIT",
   "type": "module",
   "main": "./index.js",
   "engines": {
-    "dsh": "^0.2.1-rc.3"
+    "dsh": ">=0.2.2-rc.1"
   },
   "exports": {
     ".": "./index.js",
